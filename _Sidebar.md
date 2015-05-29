@@ -1,5 +1,5 @@
 ##News
-Started wiki page!!
+* Started wiki page!!
 
 ##Links
 
