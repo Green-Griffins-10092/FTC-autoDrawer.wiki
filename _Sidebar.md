@@ -1,4 +1,4 @@
-##News:
+##News
 Started wiki page!!
 
 ##Links
