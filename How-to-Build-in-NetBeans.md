@@ -5,7 +5,7 @@ This tutorial will (hopefully) cover how to clone the project from gitHub, open 
 
 * If you already have java and NetBeans go to the **cloning in NetBeans** section. 
 
-* If you already know how to clone then skip to the **building in NetBeans** section.
+* If you already know how to clone then skip to the **opening, running, and building** section.
 
 * And if you can do all of this then why did you come to this page??? :smirk: 
 
