@@ -1,5 +1,3 @@
-###Links
+##Links
 
--Coming soon-
-
-Other stuff
+##Other stuff
