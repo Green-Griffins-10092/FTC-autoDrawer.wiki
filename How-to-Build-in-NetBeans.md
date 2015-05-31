@@ -17,7 +17,7 @@ If you want to download the project and build it/ look at the code using the net
 
 [Java](https://java.com/en/download/)
 
-Just do what the installer tells you to, the default settings are more then likely correct (It is what I used :smile: ). Just be werey of the other software it tryes to get you to install...
+Just do what the installer tells you to, the default settings are more then likely correct (It is what I used :smile: ). Just be wary of the other software it tries to get you to install...
 ##2. Cloning in NetBeans
 
 Once everything is installed open up net beans it should (hopefully)look something like this:
