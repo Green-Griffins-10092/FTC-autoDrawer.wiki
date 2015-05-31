@@ -79,6 +79,6 @@ If everything has gone alright you should be greeted with the autoDrawer project
 
 ####Building
 
-If you are finished messing around with the project or are tiered of loading netBeans up whenever you want to use autoDrawer, you can build the project into a executable .jar file!
+If you are finished messing around with the project or are tired of loading netBeans up whenever you want to use autoDrawer, you can build the project into a executable .jar file!
 
 -Coming soon-
