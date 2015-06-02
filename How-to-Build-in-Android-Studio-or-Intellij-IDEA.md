@@ -5,8 +5,8 @@ This page will cover how to clone this project from GitHub, open it, and build o
 //TO-DO: make it nice and pretty!
 
 Navigate to the welcome screen.
-![Android Studio Start Screen](Android_Studio_Start.png)
-![Intellij IDEA Start Screen](Intellij_IDEA_Start.png)
+![Android Studio Start Screen](Android_Studio_Start.PNG)
+![Intellij IDEA Start Screen](Intellij_IDEA_Start.PNG)
 Select "Check out project from Version Control", then selected GitHub.
 If prompted login to GitHub with your account or create one.
 In the Git Repository Field enter "https://github.com/archerD/FTC-autoWriter.git" and enter your desired Parent Directory.
