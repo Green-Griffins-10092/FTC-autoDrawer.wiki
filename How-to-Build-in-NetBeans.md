@@ -29,7 +29,7 @@ Next you will click the Team button and under git click clone:
 ![test](http://i.imgur.com/4uNaMZD.png)
 
 This will bring up a dialog asking what respository you want to clone:
-Paste this into the Repository URL: https://github.com/archerD/FTC-autoWriter.git 
+Paste this into the Repository URL: https://github.com/Green-Griffins-10092/FTC-autoWriter.git 
 
 (This is the https location that the project is hosted at)
 
