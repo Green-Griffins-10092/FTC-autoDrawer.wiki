@@ -9,7 +9,7 @@ Navigate to the welcome screen.
 ![Intellij IDEA Start Screen](Intellij_IDEA_Start.PNG)
 Select "Check out project from Version Control", then selected GitHub.
 If prompted login to GitHub with your account or create one.
-In the Git Repository Field enter "https://github.com/archerD/FTC-autoWriter.git" and enter your desired Parent Directory.
+In the Git Repository Field enter "https://github.com/Green-Griffins-10092/FTC-autoWriter.git" and enter your desired Parent Directory.
 Click clone.
 
 If you would like to open the file click open when prompted.
